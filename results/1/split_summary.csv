@@ -1,0 +1,2 @@
+seed,train_pool,val,test,labeled,unlabeled
+123,56000,7000,7000,11200,44800

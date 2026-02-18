@@ -1,0 +1,21 @@
+{
+  "seed": 123,
+  "init_type": "he",
+  "preprocessing": "minmax",
+  "lr": 0.01,
+  "momentum": 0.9,
+  "batch_size": 128,
+  "max_epochs": 50,
+  "early_stop_window": 10,
+  "train_labeled_size": 5600,
+  "lambda": 1e-05,
+  "dropout_p": 0.25,
+  "epochs_ran": 49,
+  "early_stopped": true,
+  "training_time": 3.342344045639038,
+  "final_weight_l2": 29.950013096063007,
+  "val_loss": 0.401740613256182,
+  "val_acc": 0.8607142857142858,
+  "test_loss": 0.3942884202684675,
+  "test_acc": 0.8658571428571429
+}

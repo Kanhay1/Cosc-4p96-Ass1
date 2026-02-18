@@ -1,0 +1,7 @@
+# python cache
+__pycache__/
+*.pyc
+
+# mac + editor files
+.DS_Store
+.vscode/
